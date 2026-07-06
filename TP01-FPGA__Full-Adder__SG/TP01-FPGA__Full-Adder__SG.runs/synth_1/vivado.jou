@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Jul  6 03:25:37 2026
+# Process ID: 31728
+# Current directory: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/TP01-FPGA__Full-Adder__SG.runs/synth_1
+# Command line: vivado.exe -log full_adder.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source full_adder.tcl
+# Log file: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/TP01-FPGA__Full-Adder__SG.runs/synth_1/full_adder.vds
+# Journal file: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/TP01-FPGA__Full-Adder__SG.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source full_adder.tcl -notrace

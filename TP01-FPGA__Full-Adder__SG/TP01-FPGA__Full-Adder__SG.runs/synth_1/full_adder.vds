@@ -1,0 +1,67 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Jul  6 03:25:37 2026
+# Process ID: 31728
+# Current directory: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/TP01-FPGA__Full-Adder__SG.runs/synth_1
+# Command line: vivado.exe -log full_adder.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source full_adder.tcl
+# Log file: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/TP01-FPGA__Full-Adder__SG.runs/synth_1/full_adder.vds
+# Journal file: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/TP01-FPGA__Full-Adder__SG.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source full_adder.tcl -notrace
+Command: synth_design -top full_adder -part xc7z010clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 17992
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1138.559 ; gain = 12.230
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'full_adder' [C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/full_adder.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'full_adder' (1#1) [C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/full_adder.vhd:16]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1190.617 ; gain = 64.289
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1208.547 ; gain = 82.219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1208.547 ; gain = 82.219
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1208.547 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/Cora-Z7-10-Master.xdc]
+Finished Parsing XDC File [C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/Cora-Z7-10-Master.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1269.352 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1269.352 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1269.352 ; gain = 143.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1269.352 ; gain = 143.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1269.352 ; gain = 143.023
+---------------------------------------------------------------------------------

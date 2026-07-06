@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../full_adder.vhd" \
+"../../../../../testbench_full_adder.vhd" \
+
+# Do not sort compile order
+nosort

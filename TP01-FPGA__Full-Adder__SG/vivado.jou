@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Jul  6 03:22:41 2026
+# Process ID: 23756
+# Current directory: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent27440 C:\Users\PC\05_EDUCATION_TRAINING\a_Courses\2026_POEI_FPGA_AJC-EXPLEO\03_Exercices_TP\TP01-FPGA__Full-Adder__SCHUSTER-Guillaume\TP01-FPGA__Full-Adder__SG\TP01-FPGA__Full-Adder__SG.xpr
+# Log file: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/vivado.log
+# Journal file: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/TP01-FPGA__Full-Adder__SG.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source testbench_full_adder.tcl
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+report_drc -name drc_1 -ruledecks {default}
+report_ssn -name ssn_1
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+open_project C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+current_project TP01-FPGA__Full-Adder__SG
+close_sim
+close_project

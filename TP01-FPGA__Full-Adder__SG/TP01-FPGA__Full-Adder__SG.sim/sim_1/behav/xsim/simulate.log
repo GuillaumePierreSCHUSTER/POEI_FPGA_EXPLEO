@@ -1,0 +1,12 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Warning: simulation end
+Time: 170 ns  Iteration: 0  Process: /testbench_full_adder/line__43  File: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/testbench_full_adder.vhd
+Warning: simulation end
+Time: 340 ns  Iteration: 0  Process: /testbench_full_adder/line__43  File: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/testbench_full_adder.vhd
+Warning: simulation end
+Time: 510 ns  Iteration: 0  Process: /testbench_full_adder/line__43  File: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/testbench_full_adder.vhd
+Warning: simulation end
+Time: 680 ns  Iteration: 0  Process: /testbench_full_adder/line__43  File: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/testbench_full_adder.vhd
+Warning: simulation end
+Time: 850 ns  Iteration: 0  Process: /testbench_full_adder/line__43  File: C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/testbench_full_adder.vhd

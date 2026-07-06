@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="synth_1" LaunchDir="C:/Users/PC/05_EDUCATION_TRAINING/a_Courses/2026_POEI_FPGA_AJC-EXPLEO/03_Exercices_TP/TP01-FPGA__Full-Adder__SCHUSTER-Guillaume/TP01-FPGA__Full-Adder__SG/TP01-FPGA__Full-Adder__SG.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+
