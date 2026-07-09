@@ -1,0 +1,1 @@
+-wto "86adfc579abc4f818009de25422ffcab" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "tb_led_blinker_behav" "xil_defaultlib.tb_led_blinker" -log "elaborate.log" 

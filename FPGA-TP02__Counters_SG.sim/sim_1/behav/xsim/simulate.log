@@ -1,0 +1,4 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Warning: Simulation end
+Time: 566 ns  Iteration: 0  Process: /tb_led_blinker/line__61  File: C:/FPGA/FPGA-TP02__Counters_SG/tb_led_blinker.vhd
