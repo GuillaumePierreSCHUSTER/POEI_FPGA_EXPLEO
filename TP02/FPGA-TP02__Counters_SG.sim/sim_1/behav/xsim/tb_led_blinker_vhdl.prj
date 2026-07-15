@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../counter_unit.vhd" \
+"../../../../led_blinker.vhd" \
+"../../../../tb_led_blinker.vhd" \
+"../../../../tb_counter_unit.vhd" \
+
+# Do not sort compile order
+nosort

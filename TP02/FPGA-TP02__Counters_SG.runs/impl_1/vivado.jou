@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Jul  9 14:51:48 2026
+# Process ID: 30736
+# Current directory: C:/FPGA/FPGA-TP02__Counters_SG/FPGA-TP02__Counters_SG.runs/impl_1
+# Command line: vivado.exe -log led_blinker.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source led_blinker.tcl -notrace
+# Log file: C:/FPGA/FPGA-TP02__Counters_SG/FPGA-TP02__Counters_SG.runs/impl_1/led_blinker.vdi
+# Journal file: C:/FPGA/FPGA-TP02__Counters_SG/FPGA-TP02__Counters_SG.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source led_blinker.tcl -notrace
